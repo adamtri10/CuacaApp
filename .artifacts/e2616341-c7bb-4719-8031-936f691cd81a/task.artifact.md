@@ -1,0 +1,14 @@
+- [x] Update Data Layer
+    - [x] Update `WeatherResponse.kt` (City models & extra weather fields)
+    - [x] Update `WeatherApiService.kt` (Geocoding API & dynamic params)
+    - [x] Update `WeatherRepository.kt` (Search city logic)
+- [x] Update UI State & ViewModel
+    - [x] Update `WeatherUiState.kt`
+    - [x] Update `WeatherViewModel.kt` (Search & Selection logic)
+- [x] Update UI Components
+    - [x] Implement SearchBar in `WeatherScreen.kt`
+    - [x] Implement WeatherDetailBottomSheet in `WeatherScreen.kt`
+    - [x] Finalize `WeatherContent` with interactions
+- [ ] Verification
+    - [ ] Manual testing of search
+    - [ ] Manual testing of detail view
