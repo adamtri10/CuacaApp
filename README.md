@@ -13,7 +13,7 @@
 ## Detail Per hari
 
 <p align="center">
-  <img src="assets/NormalMode.jpeg" width="350">
+  <img src="assets/Detail.jpeg" width="350">
 </p>
 
 
